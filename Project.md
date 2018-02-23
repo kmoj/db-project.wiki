@@ -5,10 +5,13 @@ Currently, I found that there are missing an online platform that is specificall
 My solution is to create a website that allows movie reviewers to score and write reviews for movie that they interest in, and allow registered users to leave their comments and share their opinions with the writer. Hopefully through this online platform, the users can get a deeper insight into the movie from others reviews and comments, find someone who shared the same interests and provided helpful information for those who want to pick a perfect movie for the weekend.
 
 ### 3 potential movie domain objects
+
 Movie
 -	This object can provide basic information about a movie, e.g. title, plot, casts.
+
 Movie Reviews
 -	This object provides the reviewers’ scoring and review about a specific movie, and contains a comment section for user to leave their comments about the review.
+
 Sound Tracks
 -	This object is mainly a playlist of music that are used in a specific movie. For each music in the playlist, there will some basic information provided about them, e.g. title, issued year.
 
@@ -33,3 +36,4 @@ Movie producer
 -	Can login in and login out as movie producer
 -	Can add movie to the database 
 -	Can lottery some normal user to get free movie tickets
+-       Can send request to movie reviewer to write a review for their movie
