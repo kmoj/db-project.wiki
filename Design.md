@@ -1,1 +1,1 @@
-s
+UML Class Diagram
