@@ -40,3 +40,6 @@ Movie Seller
 -	Can remove movie from their sell list, if it’s no longer available
 -	Can add sound track to their sell list
 -	Can remove sound track from their sell list, if it’s no longer available
+
+### API
+For this object, I will mainly using API from http://www.omdbapi.com/. In my design, the API will using to populate the movie information whenever a normal user clicks a specific movie for details or a seller want to add more information about the movie that they are selling. The other way to use it is to use it for normal user to search for a movie. From the API, the user can get results from a much larger database, and increase the chances of finding want they have in mind. Besides, I can load poster from the API. It is one way of trying to beautify my website application.
