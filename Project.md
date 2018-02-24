@@ -16,6 +16,7 @@ Sound Tracks
 Normal user
 -	Can register
 -	Can login in and login out
+-	Can search for a movie for details
 -	Can follow a reviewer
 -	Can send message to seller
 -	Can rate a seller
