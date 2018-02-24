@@ -6,25 +6,34 @@ My solution is to create a website that allows movie reviewers to write reviews 
 
 ### 3 potential movie domain objects
 Movie
--	This object can provide basic information about a movie, e.g. title, plot, casts. And has a list of sound tracks.
+-	This object can provide basic information about a movie, e.g. title, plot, casts. 
+	-  Relationship with other objects
+	   -  A movie can have many reviews
+       -  A movie can have many sound tracks
+
 Movie Reviews
 -	This object provides the reviewers’ scoring and review about a specific movie, and contains a comment section for user to leave their comments about the review.
+	-  Relationship with other objects
+	   -  A movie review can belong to a movie
+       -  A movie review can include a sound track as background music
+
 Sound Tracks
 -	This object is mainly a playlist of music that are used in a specific movie. For each music in the playlist, there will some basic information provided about them, e.g. title, duration.
+	-  Relationship with other objects
+	   -  A sound track belongs to a movie
+       -  A sound track can be included in a movie review as background music
 
 ### 3 potential users
 Normal user
--	Can register
 -	Can login in and login out
 -	Can search for a movie for details
 -	Can follow a reviewer
--	Can send message to seller
--	Can rate a seller
--	Can buy movies from seller
+-	Can send message to admin
 -	Can leave a comment on movie reviews
 -	Can send message to reviewer
--	Can rate Sound Tracks
+-	Can rate sound tracks
 -	Can rate movies
+- 	Can add a movie to like list
 
 Movie reviewer
 -	Can login in and login out as reviewer
