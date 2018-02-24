@@ -10,7 +10,7 @@ Movie
 Movie Reviews
 -	This object provides the reviewers’ scoring and review about a specific movie, and contains a comment section for user to leave their comments about the review.
 Sound Tracks
--	This object is mainly a playlist of music that are used in a specific movie. For each music in the playlist, there will some basic information provided about them, e.g. title,duration.
+-	This object is mainly a playlist of music that are used in a specific movie. For each music in the playlist, there will some basic information provided about them, e.g. title, duration.
 
 ### 3 potential users
 Normal user
@@ -33,14 +33,13 @@ Movie reviewer
 -	Can write movie reviews
 -	Can delete the movie reviews write by them self
 
-Movie Seller
--	Can login in and login out as movie seller
--	Can sell movie to normal user
--	Can send message to normal user
--	Can add movie to their sell list
--	Can remove movie from their sell list, if it’s no longer available
--	Can add sound track to their sell list
--	Can remove sound track from their sell list, if it’s no longer available
+Admin
+-	Can login in and login out as admin
+-	Can do CRUD operation to user
+-	Can do CRUD operation to movie reviewer
+-	Can do CRUD operation to movie
+-	Can do CRUD operation to sound track
+-	Can do CRUD operation to movie review
 
 ### API
-For this object, I will mainly using API from http://www.omdbapi.com/. In my design, the API will using to populate the movie information whenever a normal user clicks a specific movie for details or a seller want to add more information about the movie that they are selling. The other way to use it is to use it for normal user to search for a movie. From the API, the user can get results from a much larger database, and increase the chances of finding want they have in mind. Besides, I can load poster from the API. It is one way of trying to beautify my website application.
+For this object, I will mainly using API from http://www.omdbapi.com/. In my design, the API will using to populate the movie information whenever a normal user clicks a specific movie for details or a admin want to add more information about the movie to the inventory. The other way to use it is to use it for normal user to search for a movie. From the API, the user can get results from a much larger database, and increase the chances of finding want they have in mind. Besides, I can load poster from the API. It is one way of trying to beautify my website application.
