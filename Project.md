@@ -1,8 +1,8 @@
 ## problem statement
-Currently, I found that there are missing an one-stop-shop online platform that is specifically purposed for movie lovers or movie reviews to share their insight or comments about the movie that they have watched, and provide helpful information for movie goers or buyers to choice the perfect movie for them.
+Currently, I found that there are missing a one-stop-shop online platform that is specifically purposed for movie lovers or movie reviews to share their insight or comments about the movie that they have watched, and provide helpful information for movie goers or buyers to choose the perfect movie for them.
 
 ## proposed solution
-My solution is to create a website that allows movie reviewers to score and write reviews for movie that they interest in, and allow registered users to leave their comments and share their opinions with the writer. Hopefully through this online platform, the users can get a deeper insight into the movie from others reviews and comments, find someone who shared the same interests and provided helpful information for those who want to pick a perfect movie for the weekend.
+My solution is to create a website that allows movie reviewers to write reviews for movie that they interest in, and allow registered users to leave their comments and share their opinions with the writer. Hopefully through this online platform, the users can get a deeper insight into the movie from others reviews and comments, find someone who shared the same interests and provided helpful information for those who want to pick a perfect movie for the weekend.
 
 ### 3 potential movie domain objects
 Movie
